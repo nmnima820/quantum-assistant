@@ -1,0 +1,26 @@
+# رازها و داده‌های شخصی
+settings.json
+api_key.txt
+*.db
+*.db-journal
+chats/
+exports/
+backups/
+chat_logs.jsonl
+error.log
+
+# ساخته‌شده‌ها
+*.exe
+*.ico
+*.lnk
+launcher.pyw
+build_files/
+launcher_build/
+dist/
+temp/
+__pycache__/
+*.pyc
+
+# نوت‌بوک‌ها (ممکن است کلید یا خروجی داشته باشند)
+*.ipynb
+.ipynb_checkpoints/
