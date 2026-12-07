@@ -1,0 +1,8 @@
+sympy
+numpy
+scipy
+matplotlib
+openai
+pywebview
+pypdf
+python-docx
