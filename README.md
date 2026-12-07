@@ -64,18 +64,7 @@ git clone https://github.com/nmnima820/quantum-assistant.git
 cd quantum-assistant
 pip install -r requirements.txt
 python quantum_app.py
-```
-بعد دکمه ⚙ را بزنید و کلید API و مدل را وارد کنید. کلید فقط در فایل محلی `settings.json`
-ذخیره می‌شود (در `.gitignore` است و منتشر نمی‌شود).
-
-### آیکون دسکتاپ / exe در ویندوز
-- `build_launcher.py` – ساخت یک exe کوچک که `quantum_app.py` را اجرا می‌کند (پیشنهادی: برای آپدیت فقط `quantum_app.py` را جایگزین کنید)
-- `build_exe.py` – ساخت exe کامل با PyInstaller
-- `setup_shortcut.py` – میانبر ساده روی دسکتاپ
-
-### امنیت
-کلید API را هرگز داخل کد نگذارید و `settings.json`، `api_key.txt` و `quantum.db` را commit نکنید.
-اگر کلیدی یک بار منتشر شد، آن را باطل و کلید جدید بسازید.
+```.
 
 ### مجوز
 MIT
