@@ -38,9 +38,6 @@ Then click ⚙ and enter your API key and model. The key is stored only in a loc
 Never put your API key in the code or commit `settings.json`, `api_key.txt` or `quantum.db`.
 If a key was ever published, revoke it and create a new one.
 
-### License
-MIT
-
 ---
 
 ## فارسی
@@ -65,6 +62,3 @@ cd quantum-assistant
 pip install -r requirements.txt
 python quantum_app.py
 ```.
-
-### مجوز
-MIT
